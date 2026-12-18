@@ -181,7 +181,7 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .filters button:active{transform:scale(.96)}
 .filters button[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#0A0A0B}
 .filters button[aria-pressed="true"] span{background:rgba(0,0,0,.16);color:#0A0A0B}
-.count{font-size:13.5px;color:var(--muted);margin:14px 0 18px}
+.count{font-size:14.5px;color:var(--muted);margin:14px 0 18px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .card{position:relative;display:flex;flex-direction:column;gap:14px;padding:12px;border-radius:22px;background:var(--s1);border:1px solid var(--line);transition:border-color .25s,background .25s,translate .25s}
 .card:hover{border-color:rgba(255,107,44,.42);background:#161619;translate:0 -3px}
@@ -207,13 +207,13 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .art .o{fill:var(--orange)}.art .s{fill:var(--sky)}.art .os{stroke:var(--orange)}.art .ss{stroke:var(--sky)}.art .dim{stroke:rgba(255,255,255,.14)}
 .body{display:flex;flex-direction:column;gap:8px;padding:2px 6px 6px}
 .wide .body{padding:6px 10px 8px 0}
-.kind{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:13px;font-weight:650;color:var(--sky)}
-.kind span{color:var(--muted);font-weight:500}
+.kind{font-size:13px;font-weight:650;color:var(--sky);text-wrap:pretty}
+.kind span{margin-left:6px;font-size:14px;color:var(--muted);font-weight:500}
 .card h3{font-size:17px;font-weight:700;line-height:1.32;letter-spacing:-.005em;text-wrap:pretty}
 .wide h3{font-size:clamp(18px,1.6vw,21px)}
 .card h3 a{text-decoration:none}
 .card h3 a:hover{text-decoration:underline;text-decoration-color:var(--orange)}
-.by{font-size:13.5px;color:var(--muted)}
+.by{font-size:14.5px;color:var(--muted)}
 .by b{color:var(--soft);font-weight:650}
 .desc{font-size:14.5px;line-height:1.55;color:var(--soft)}
 .desc strong{color:var(--text);font-weight:650}
@@ -230,14 +230,14 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
   <h2 class="sh">Work</h2>
   <div class="workwrap">
   <div class="filters" role="group" aria-label="Filter work by type">
-    <button type="button" data-f="all" aria-pressed="true">All <span>14</span></button>
+    <button type="button" data-f="all" aria-pressed="true">All <span>13</span></button>
     <button type="button" data-f="research" aria-pressed="false">Research <span>3</span></button>
     <button type="button" data-f="policy" aria-pressed="false">Policy <span>2</span></button>
     <button type="button" data-f="dashboards" aria-pressed="false">Dashboards <span>3</span></button>
-    <button type="button" data-f="tools" aria-pressed="false">Tools <span>5</span></button>
+    <button type="button" data-f="tools" aria-pressed="false">Tools <span>4</span></button>
     <button type="button" data-f="talks" aria-pressed="false">Talks <span>1</span></button>
   </div>
-  <p class="count" id="count" aria-live="polite">Showing all 14 projects. Click a thumbnail to download the paper or open the dashboard.</p>
+  <p class="count" id="count" aria-live="polite">Showing all 13 projects. Click a thumbnail to download the paper or open the dashboard.</p>
 
   <div class="grid" id="grid">
 
@@ -250,7 +250,7 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
       <div class="body">
         <p class="kind">Policy paper <span>December 2026</span></p>
         <h3><a href="https://drive.google.com/file/d/189M4MlmwoKkfJv-7prt6ZS6_ofLb4Fbb/view?usp=sharing">Who Decides When AI Grades? Scoring State K-12 AI Guidance Against Five Student Protections</a></h3>
-        <p class="by"><b>Dhruv Suryavanshi</b>, sole author</p>
+        <p class="by"><b>Dhruv Suryavanshi</b>, Sole Author</p>
         <p class="desc">Scores the K–12 AI guidance of 41 states, DC and Puerto Rico against five student protections drawn from international AI frameworks, on a five-level scale (two coding passes, quadratic weighted kappa 0.90). <strong>The recommendations of Texas’s AI in Education Task Force score 6 of 20, below 40 of the 43 jurisdictions.</strong></p>
         <div class="acts">
           <a class="act go" href="https://drive.google.com/uc?export=download&amp;id=189M4MlmwoKkfJv-7prt6ZS6_ofLb4Fbb"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg>Download PDF</a>
@@ -274,7 +274,7 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
         <span class="badge wait">Paper in progress</span>
       </div>
       <div class="body">
-        <p class="kind">Working paper <span>Expected mid-2027</span></p>
+        <p class="kind">Working paper <span>Expected Mid-2027</span></p>
         <h3>Do School Bonds Improve Student Achievement? Regression Discontinuity Evidence from Texas Bond Elections</h3>
         <p class="by"><b>Dhruv Suryavanshi</b> and X. Liu</p>
         <p class="desc">When a bond passes or fails by a handful of votes, which side it lands on is close to a coin flip. I built the election and outcomes dataset, with a crosswalk to state testing calendars so every baseline score predates the vote, and estimated effects on district STAAR outcomes at the 50% cutoff. I extended the design to a dynamic regression discontinuity for districts that return to the ballot after a loss, and took the study through five rounds of external methods review against What Works Clearinghouse standards.</p>
@@ -288,7 +288,7 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
         <span class="badge"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg>Findings</span>
       </a>
       <div class="body">
-        <p class="kind">Working paper <span>Preliminary findings, paper expected mid-2027</span></p>
+        <p class="kind">Working paper <span>Preliminary Findings, paper expected Mid-2027</span></p>
         <h3><a href="https://docs.google.com/presentation/d/1i59aetPKAr4yu6EOH0MzDH7fSm4fzBBI60bI3kvy4_s/edit?usp=sharing">Kindergarten Retention and Third-Grade Outcomes in Texas: Evidence from Statewide Linked Administrative Data</a></h3>
         <p class="by">D. Antoine, E. Lanai and <b>D. Suryavanshi</b></p>
         <p class="desc">Should children who start kindergarten not ready repeat it? With the UT Dallas Education Research Center, I co-lead the analysis, linking early childhood, enrollment and assessment records for nearly 200,000 children to compare third-grade test scores, attendance and discipline for retained and promoted children, with sensitivity analysis for unobserved selection.</p>
@@ -308,7 +308,7 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
       <div class="body">
         <p class="kind">Policy paper <span>November 2026</span></p>
         <h3><a href="https://drive.google.com/file/d/10Qo0_owGhzOoxbL4YnKP6w_vsHP3a5AJ/view?usp=sharing">What Texas Students Are Owed: Five Protections from Global AI Frameworks for the State’s First K-12 AI Guidance</a></h3>
-        <p class="by"><b>Dhruv Suryavanshi</b>, sole author</p>
+        <p class="by"><b>Dhruv Suryavanshi</b>, Sole Author</p>
         <p class="desc">Texas is one of five states without statewide K–12 AI guidance. This paper compares the AI in Education Task Force’s proposal with international AI frameworks and recent guidance from Oklahoma, Maryland and California, and names five protections to add, from human determination of consequential decisions to a family right to request review.</p>
         <div class="acts">
           <a class="act go" href="https://drive.google.com/uc?export=download&amp;id=10Qo0_owGhzOoxbL4YnKP6w_vsHP3a5AJ"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg>Download PDF</a>
@@ -437,7 +437,7 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
         </svg>
       </div>
       <div class="body">
-        <p class="kind">Analysis <span>Education Pioneers fellowship, 2024</span></p>
+        <p class="kind">Analysis <span>Education Pioneers Summer Fellowship, 2024</span></p>
         <h3>HB 3 Board Goals Analysis</h3>
         <p class="desc">Board goals across 25+ priority districts in Dallas County and across Texas, presented to 60+ internal and external stakeholders. It became the basis for districts’ second-cycle goal setting.</p>
       </div>
@@ -453,29 +453,14 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
             <path d="M50 114v28c0 8 21 14 46 14s46-6 46-14v-28" class="ss"/>
           </g>
           <text x="172" y="96" class="big">80+</text>
-          <text x="172" y="120" class="sm">views, versioned</text>
+          <text x="172" y="120" class="sm">data views, versioned</text>
           <text x="172" y="138" class="sm">14 years of statewide data</text>
         </svg>
       </div>
       <div class="body">
         <p class="kind">Tool <span>Snowflake</span></p>
-        <h3>Research Data Warehouse</h3>
+        <h3>Longitudinal Data Warehouse</h3>
         <p class="desc">A Snowflake warehouse with versioned procedures, so 14 years of statewide student-level data serve repeated studies instead of one-off pulls, with Census and IPUMS APIs for socioeconomic covariates. It cut ad-hoc turnaround by more than 30%.</p>
-      </div>
-    </article>
-
-    <article class="card" data-cat="tools" id="w-cohort">
-      <div class="thumb art" role="img" aria-label="Illustration: grades K through 12 with grades 7 and 8 highlighted">
-        <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet">
-          <g id="grades"></g>
-          <text x="160" y="150" text-anchor="middle" class="mid">Grades 7 and 8</text>
-          <text x="160" y="168" text-anchor="middle" class="sm">where interventions would raise bonus funding</text>
-        </svg>
-      </div>
-      <div class="body">
-        <p class="kind">Analysis <span>R, machine learning</span></p>
-        <h3>College-Readiness Cohort Analysis</h3>
-        <p class="desc">Tracked a student cohort with machine learning models to find where targeted college-readiness interventions would raise districts’ outcomes-bonus funding. The answer pointed to 7th and 8th grade.</p>
       </div>
     </article>
 
@@ -531,7 +516,7 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
     <li><time>2024</time><span><b>MS, Statistics and Data Science</b>, University of Houston</span></li>
     <li><time>2023</time><span><b>BS, Statistics</b>, Fergusson College, Pune</span></li>
   </ul>
-  <h3 class="sub">Leadership and teaching</h3>
+  <h3 class="sub">Leadership</h3>
   <ul class="mini">
     <li><time>2026</time><span><b>Data Lead</b>, Texas Education Policy-Data (TExPD) Fellowship</span></li>
     <li><time>2025 – 2026</time><span><b>Research 101</b>, co-designed and facilitated sessions that help staff read and question research</span></li>
@@ -545,15 +530,16 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .skills h3{font-size:15px;font-weight:650;color:var(--sky);margin-bottom:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
 .chips li{padding:8px 14px 7px;border-radius:999px;font-size:14px;font-weight:550;color:var(--text);background:rgba(124,198,255,.08);border:1px solid rgba(124,198,255,.2);transition:background .2s,border-color .2s,transform .18s}
+.chips li[title]{cursor:help}
 .chips li:hover{background:rgba(255,107,44,.14);border-color:rgba(255,107,44,.45);transform:translateY(-2px)}
 .cert{font-size:14px;color:var(--muted)}
 </style>
 <section id="skills" class="sec">
   <h2 class="sh">Skills</h2>
   <div class="skills">
-    <div><h3>Methods</h3><ul class="chips"><li>Regression discontinuity</li><li>Dynamic RD</li><li>Program evaluation</li><li>Sensitivity analysis</li><li>Linking administrative records</li><li>Policy document coding</li><li>Multivariate analysis</li><li>Machine learning</li><li>NLP</li></ul></div>
+    <div><h3>Methods</h3><ul class="chips"><li>Regression Discontinuity</li><li>Dynamic RD</li><li>Program Evaluation</li><li>Sensitivity Analysis</li><li>Linking Administrative Records</li><li>Policy Document Coding</li><li>Multivariate Analysis</li><li>Machine Learning</li><li>NLP</li></ul></div>
     <div><h3>Software</h3><ul class="chips"><li>R</li><li>Python</li><li>SQL</li><li>Stata</li><li>Snowflake</li><li>Tableau</li><li>Power BI</li><li>Alteryx</li></ul></div>
-    <div><h3>Data</h3><ul class="chips"><li>STAAR</li><li>PEIMS</li><li>Texas early childhood records</li><li>U.S. Census</li><li>IPUMS</li></ul></div>
+    <div><h3>Data</h3><ul class="chips"><li title="State of Texas Assessments of Academic Readiness">STAAR</li><li title="Public Education Information Management System">PEIMS</li><li title="Texas Education Research Center at UT Dallas">Texas ERC</li><li title="Texas Higher Education Coordinating Board">THECB</li><li title="Texas Workforce Commission">TWC</li><li title="Texas Academic Performance Reports">TAPR</li><li title="Texas Public Education Information Resource">TPEIR</li><li title="College, Career and Military Readiness">CCMR</li><li title="American Community Survey">ACS</li><li title="Integrated Public Use Microdata Series">IPUMS</li><li title="National Center for Education Statistics">NCES</li><li title="NWEA Measures of Academic Progress">NWEA MAP</li><li title="i-Ready Diagnostic, Curriculum Associates">i-Ready</li></ul></div>
     <p class="cert">Certified in R, Python, SQL, Snowflake, Alteryx and Tableau. Texas student records accessed through the UT Dallas Education Research Center.</p>
   </div>
 </section>
@@ -596,7 +582,7 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
-  // Generated parts of two illustrations (no data, just shapes).
+  // Generated part of one illustration (no data, just shapes).
   const dots = $('#dots');
   if (dots) {
     let g = '';
@@ -605,14 +591,6 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
       g += `<circle cx="${52 + c * 24}" cy="${52 + r * 24}" r="7" ${on ? 'class="o"' : 'fill="none" class="ss" stroke-width="1.5"'}/>`;
     }
     dots.innerHTML = g;
-  }
-  const grades = $('#grades');
-  if (grades) {
-    const gs = ['K','1','2','3','4','5','6','7','8','9','10','11','12'];
-    grades.innerHTML = gs.map((t, i) => {
-      const x = 22 + i * 21.9, hot = t === '7' || t === '8';
-      return `<rect x="${x}" y="${70 - (hot ? 10 : 0)}" width="18" height="${hot ? 54 : 34}" rx="5" ${hot ? 'class="o"' : 'fill="none" class="ss" stroke-width="1.3"'}/><text x="${x + 9}" y="124" text-anchor="middle" class="sm">${t}</text>`;
-    }).join('');
   }
 
   // Cursor glow.
@@ -663,13 +641,22 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
   // Work filters with a smooth reshuffle.
   const grid = $('#grid'), count = $('#count');
   const cards = $$('#grid .card');
-  const names = { all: 'all 14 projects', research: 'research', policy: 'policy papers', dashboards: 'public dashboards', tools: 'tools and analyses', talks: 'talks' };
+  const names = { research: 'research', policy: 'policy papers', dashboards: 'public dashboards', tools: 'tools and analyses', talks: 'talks' };
+  // Counts come from the cards themselves, so they stay right when a card is added or removed.
+  const allText = `Showing all ${cards.length} projects. Click a thumbnail to download the paper or open the dashboard.`;
+  if (count.textContent !== allText) count.textContent = allText;
+  $$('.filters button').forEach(b => {
+    const n = b.dataset.f === 'all' ? cards.length : cards.filter(c => c.dataset.cat === b.dataset.f).length;
+    const badge = b.querySelector('span');
+    if (badge) badge.textContent = n;
+    b.hidden = n === 0;
+  });
   const filter = f => {
     const before = new Map(cards.map(c => [c, c.hidden ? null : c.getBoundingClientRect()]));
     cards.forEach(c => { c.hidden = !(f === 'all' || c.dataset.cat === f); });
     $$('.filters button').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f ? 'true' : 'false'));
     const n = cards.filter(c => !c.hidden).length;
-    count.textContent = f === 'all' ? 'Showing all 14 projects. Click a thumbnail to download the paper or open the dashboard.' : `Showing ${n} ${n === 1 ? 'item' : 'items'}: ${names[f]}.`;
+    count.textContent = f === 'all' ? allText : `Showing ${n} ${n === 1 ? 'item' : 'items'}: ${names[f]}.`;
     if (reduce) return;
     cards.forEach(c => {
       if (c.hidden) return;
