@@ -118,6 +118,13 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .lede{font-size:clamp(22px,2.3vw,29px);line-height:1.28;font-weight:650;letter-spacing:-.012em;max-width:30ch;text-wrap:balance}
 .t{color:var(--soft);margin-top:16px;max-width:62ch}
 .t a{color:var(--text);text-decoration-color:rgba(255,255,255,.3)}.t a:hover{text-decoration-color:var(--orange)}
+.press{list-style:none;padding:0;margin-top:14px;max-width:62ch;border-top:1px solid var(--line)}
+.press a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 16px;align-items:baseline;padding:13px 2px;border-bottom:1px solid var(--line);color:var(--soft);text-decoration:none;transition:color .2s}
+.press .src{color:var(--sky);font-size:14px;font-weight:650;white-space:nowrap}
+.press .what{font-size:15.5px;line-height:1.45}
+.press svg{width:16px;height:16px;align-self:center;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s,color .2s}
+.press a:hover{color:var(--text)}.press a:hover svg{color:var(--orange);transform:translate(2px,-2px)}
+@media (max-width:560px){.press a{grid-template-columns:minmax(0,1fr) auto}.press .src{grid-column:1/-1}}
 .now{margin-top:28px;border:1px solid var(--line);border-radius:20px;padding:18px 22px;background:rgba(255,255,255,.025)}
 .now h3{font-size:14px;font-weight:650;color:var(--sky)}
 .now ul{list-style:none;padding:0;margin-top:10px;display:grid;gap:8px}
@@ -129,7 +136,11 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
   <p class="lede">I turn statewide education data into evidence that policymakers can use.</p>
   <p class="t">My job at The Commit Partnership in Dallas is my first full-time role out of school, and it’s where I got pulled into education policy. Working with district and state data every day, I’ve seen how decisions about schools, funding and accountability ripple down to kids, and how often those decisions are made without solid evidence behind them. That’s the gap I work on: rigorous, quantitative research that helps policy get it right for students.</p>
   <p class="t">I’m also carefully interested in safe AI. Carefully, because the deeper I’ve gone, the more I’ve noticed the biases that quietly get baked into models and the harms that come from moving fast and skipping the hard conversations. That matters more as AI shows up in classrooms.</p>
-  <p class="t">Off the clock you’ll find me on a basketball court or a trail. I’ve played for 13 years. I captained my high school team in Pune, and our under-18 district games made the <a href="https://www.hindustantimes.com/pune-news/u-18-district-basketball-millennium-oust-bishop-s-kalyaninagar-boys/story-bPGQLEDGWja70MTstVjxeP.html">Hindustan Times</a> and <a href="https://www.thebridgechronicle.com/sports/millennium-and-dg-%E2%80%98b%E2%80%99-boys-enter-quarterfinals-39076">The Bridge Chronicle</a>. I’ve also played at the national level in India and spent two years running point for my college team.</p>
+  <p class="t">Off the clock you’ll find me on a basketball court or a trail. I’ve played for 13 years: I captained my high school team in Pune, played at the national level in India and spent two years running point for my college team.</p>
+  <ul class="press" aria-label="Basketball coverage">
+    <li><a href="https://www.hindustantimes.com/pune-news/u-18-district-basketball-millennium-oust-bishop-s-kalyaninagar-boys/story-bPGQLEDGWja70MTstVjxeP.html"><span class="src">Hindustan Times</span><span class="what">Quoted as team captain on why we won our under-18 district game, with my points in the match report</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+    <li><a href="https://www.thebridgechronicle.com/sports/millennium-and-dg-%E2%80%98b%E2%80%99-boys-enter-quarterfinals-39076"><span class="src">The Bridge Chronicle</span><span class="what">Our run to the under-18 district quarterfinals</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+  </ul>
   <div class="now">
     <h3>Right now</h3>
     <ul>
@@ -154,8 +165,8 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
   <h2 class="sh">News</h2>
   <ol class="news">
     <li><time datetime="2026-12">Dec 2026</time><p>Released <a href="#w-who" data-jump>“Who Decides When AI Grades?”</a>, which scores the K–12 AI guidance of 41 states, DC and Puerto Rico.</p></li>
+    <li><time datetime="2026-12">Dec 2026</time><p>Co-authored paper on youth COVID-19 vaccine hesitancy submitted to <i>Health Literacy and Communication Open</i>.</p></li>
     <li><time datetime="2026-11">Nov 2026</time><p>Released <a href="#w-texas" data-jump>“What Texas Students Are Owed”</a>, on five protections for the state’s first K–12 AI guidance.</p></li>
-    <li><time datetime="2026-11">Nov 2026</time><p>Co-authored paper on youth COVID-19 vaccine hesitancy submitted to the <i>Journal of Public Health</i>.</p></li>
     <li><time datetime="2026-10">Oct 2026</time><p>Gave the invited alumni talk <a href="#w-talk" data-jump>“Data Work That Reaches Classrooms”</a> at the University of Houston MSDS Seminar Series.</p></li>
     <li><time datetime="2026-09">Sep 2026</time><p>Shared <a href="#w-kret" data-jump>preliminary findings</a> from the kindergarten retention study.</p></li>
     <li><time datetime="2026">2026</time><p>Serving as Data Lead for the Texas Education Policy-Data (TExPD) Fellowship.</p></li>
@@ -251,16 +262,20 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
     </article>
 
     <article class="card wide" data-cat="research" id="w-bond">
-      <div class="thumb art" role="img" aria-label="Illustration: a ballot with 1,626 Texas school bond elections">
-        <svg viewBox="0 0 240 200" preserveAspectRatio="xMidYMid meet">
-          <rect x="70" y="26" width="100" height="62" rx="6" fill="none" class="dim" stroke-width="1.5"/>
-          <rect x="82" y="38" width="12" height="12" rx="2" fill="none" class="os" stroke-width="2"/><path d="M84.5 44l3 3 5-6" fill="none" class="os" stroke-width="2"/>
-          <path d="M101 44h56" class="dim" stroke-width="2"/>
-          <rect x="82" y="62" width="12" height="12" rx="2" fill="none" class="dim" stroke-width="2"/>
-          <path d="M101 68h44" class="dim" stroke-width="2"/>
-          <text x="120" y="128" text-anchor="middle" class="big">1,626</text>
-          <text x="120" y="150" text-anchor="middle" class="sm">Texas school bond elections</text>
-          <text x="120" y="166" text-anchor="middle" class="sm">2013 to 2025</text>
+      <div class="thumb art" role="img" aria-label="Histogram of yes-vote shares in 403 districts’ first bond elections: 77 failed and 326 passed, with a smooth distribution through the 50 percent cutoff">
+        <svg viewBox="0 0 240 240" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <text x="22" y="20" class="sm">403 districts, first bond election</text>
+          <path d="M36.82 148V143.8Q36.82 143 37.62 143H37.84Q38.64 143 38.64 143.8V148ZM44.08 148V133.8Q44.08 133 44.88 133H45.1Q45.9 133 45.9 133.8V148ZM51.34 148V143.8Q51.34 143 52.14 143H52.36Q53.16 143 53.16 143.8V148ZM61.02 148V143.8Q61.02 143 61.82 143H62.04Q62.84 143 62.84 143.8V148ZM63.44 148V138.8Q63.44 138 64.24 138H64.46Q65.26 138 65.26 138.8V148ZM65.86 148V143.8Q65.86 143 66.66 143H66.88Q67.68 143 67.68 143.8V148ZM68.28 148V138.8Q68.28 138 69.08 138H69.3Q70.1 138 70.1 138.8V148ZM70.7 148V138.8Q70.7 138 71.5 138H71.71Q72.51 138 72.51 138.8V148ZM75.53 148V143.8Q75.53 143 76.33 143H76.55Q77.35 143 77.35 143.8V148ZM77.95 148V133.8Q77.95 133 78.75 133H78.97Q79.77 133 79.77 133.8V148ZM80.37 148V138.8Q80.37 138 81.17 138H81.39Q82.19 138 82.19 138.8V148ZM82.79 148V138.8Q82.79 138 83.59 138H83.81Q84.61 138 84.61 138.8V148ZM85.21 148V138.8Q85.21 138 86.01 138H86.23Q87.03 138 87.03 138.8V148ZM87.63 148V143.8Q87.63 143 88.43 143H88.65Q89.45 143 89.45 143.8V148ZM90.05 148V138.8Q90.05 138 90.85 138H91.07Q91.87 138 91.87 138.8V148ZM92.47 148V133.8Q92.47 133 93.27 133H93.49Q94.29 133 94.29 133.8V148ZM94.89 148V133.8Q94.89 133 95.69 133H95.91Q96.71 133 96.71 133.8V148ZM97.31 148V138.8Q97.31 138 98.11 138H98.33Q99.13 138 99.13 138.8V148ZM99.73 148V138.8Q99.73 138 100.53 138H100.75Q101.55 138 101.55 138.8V148ZM102.15 148V138.8Q102.15 138 102.95 138H103.17Q103.97 138 103.97 138.8V148ZM104.57 148V128.8Q104.57 128 105.37 128H105.59Q106.39 128 106.39 128.8V148ZM106.99 148V123.8Q106.99 123 107.79 123H108.01Q108.81 123 108.81 123.8V148ZM109.41 148V118.8Q109.41 118 110.21 118H110.43Q111.23 118 111.23 118.8V148ZM111.83 148V108.8Q111.83 108 112.63 108H112.85Q113.65 108 113.65 108.8V148ZM114.25 148V113.8Q114.25 113 115.05 113H115.27Q116.07 113 116.07 113.8V148ZM116.67 148V103.8Q116.67 103 117.47 103H117.69Q118.49 103 118.49 103.8V148Z" fill="#4FA3EA"/>
+          <path d="M119.09 148V103.8Q119.09 103 119.89 103H120.11Q120.91 103 120.91 103.8V148ZM121.51 148V118.8Q121.51 118 122.31 118H122.53Q123.33 118 123.33 118.8V148ZM123.93 148V88.8Q123.93 88 124.73 88H124.95Q125.75 88 125.75 88.8V148ZM126.35 148V103.8Q126.35 103 127.15 103H127.37Q128.17 103 128.17 103.8V148ZM128.77 148V68.8Q128.77 68 129.57 68H129.79Q130.59 68 130.59 68.8V148ZM131.19 148V93.8Q131.19 93 131.99 93H132.21Q133.01 93 133.01 93.8V148ZM133.61 148V88.8Q133.61 88 134.41 88H134.63Q135.43 88 135.43 88.8V148ZM136.03 148V113.8Q136.03 113 136.83 113H137.05Q137.85 113 137.85 113.8V148ZM138.45 148V83.8Q138.45 83 139.25 83H139.47Q140.27 83 140.27 83.8V148ZM140.87 148V98.8Q140.87 98 141.67 98H141.89Q142.69 98 142.69 98.8V148ZM143.29 148V93.8Q143.29 93 144.09 93H144.31Q145.11 93 145.11 93.8V148ZM145.71 148V78.8Q145.71 78 146.51 78H146.73Q147.53 78 147.53 78.8V148ZM148.13 148V108.8Q148.13 108 148.93 108H149.15Q149.95 108 149.95 108.8V148ZM150.55 148V63.8Q150.55 63 151.35 63H151.57Q152.37 63 152.37 63.8V148ZM152.97 148V93.8Q152.97 93 153.77 93H153.99Q154.79 93 154.79 93.8V148ZM155.39 148V58.8Q155.39 58 156.19 58H156.41Q157.21 58 157.21 58.8V148ZM157.81 148V98.8Q157.81 98 158.61 98H158.83Q159.63 98 159.63 98.8V148ZM160.23 148V93.8Q160.23 93 161.03 93H161.25Q162.05 93 162.05 93.8V148ZM162.65 148V98.8Q162.65 98 163.45 98H163.67Q164.47 98 164.47 98.8V148ZM165.07 148V98.8Q165.07 98 165.87 98H166.09Q166.89 98 166.89 98.8V148ZM167.49 148V103.8Q167.49 103 168.29 103H168.5Q169.3 103 169.3 103.8V148ZM169.9 148V118.8Q169.9 118 170.7 118H170.92Q171.72 118 171.72 118.8V148ZM172.32 148V103.8Q172.32 103 173.12 103H173.34Q174.14 103 174.14 103.8V148ZM174.74 148V113.8Q174.74 113 175.54 113H175.76Q176.56 113 176.56 113.8V148ZM177.16 148V78.8Q177.16 78 177.96 78H178.18Q178.98 78 178.98 78.8V148ZM179.58 148V78.8Q179.58 78 180.38 78H180.6Q181.4 78 181.4 78.8V148ZM182 148V93.8Q182 93 182.8 93H183.02Q183.82 93 183.82 93.8V148ZM184.42 148V133.8Q184.42 133 185.22 133H185.44Q186.24 133 186.24 133.8V148ZM186.84 148V123.8Q186.84 123 187.64 123H187.86Q188.66 123 188.66 123.8V148ZM189.26 148V128.8Q189.26 128 190.06 128H190.28Q191.08 128 191.08 128.8V148ZM191.68 148V143.8Q191.68 143 192.48 143H192.7Q193.5 143 193.5 143.8V148ZM194.1 148V143.8Q194.1 143 194.9 143H195.12Q195.92 143 195.92 143.8V148ZM196.52 148V138.8Q196.52 138 197.32 138H197.54Q198.34 138 198.34 138.8V148ZM198.94 148V138.8Q198.94 138 199.74 138H199.96Q200.76 138 200.76 138.8V148ZM201.36 148V138.8Q201.36 138 202.16 138H202.38Q203.18 138 203.18 138.8V148ZM203.78 148V138.8Q203.78 138 204.58 138H204.8Q205.6 138 205.6 138.8V148ZM206.2 148V128.8Q206.2 128 207 128H207.22Q208.02 128 208.02 128.8V148ZM208.62 148V138.8Q208.62 138 209.42 138H209.64Q210.44 138 210.44 138.8V148ZM213.46 148V138.8Q213.46 138 214.26 138H214.48Q215.28 138 215.28 138.8V148ZM215.88 148V143.8Q215.88 143 216.68 143H216.9Q217.7 143 217.7 143.8V148Z" fill="#EE5F28"/>
+          <path d="M22 148.5H218" stroke="rgba(255,255,255,.28)" stroke-width="1"/>
+          <path d="M118.79 50V151" stroke="rgba(255,255,255,.55)" stroke-width="1" stroke-dasharray="3 2.5"/>
+          <rect x="146" y="33" width="7" height="7" rx="1.5" fill="#EE5F28"/><text x="157" y="40" class="sm">Bond passed</text>
+          <rect x="26" y="79" width="7" height="7" rx="1.5" fill="#4FA3EA"/><text x="37" y="86" class="sm">Bond failed</text>
+          <path d="M22 149V152M215.58 149V152" stroke="rgba(255,255,255,.28)" stroke-width="1"/>
+          <text x="22" y="163" text-anchor="middle" class="sm">10%</text>
+          <text x="118.79" y="163" text-anchor="middle" class="sm">50%</text>
+          <text x="215.58" y="163" text-anchor="middle" class="sm">90%</text>
+          <text x="120" y="181" text-anchor="middle" class="sm">Share of votes for the bond</text>
         </svg>
         <span class="badge wait">Paper in progress</span>
       </div>
@@ -273,19 +288,18 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
     </article>
 
     <article class="card wide" data-cat="research" id="w-kret">
-      <a class="thumb" href="https://docs.google.com/presentation/d/1i59aetPKAr4yu6EOH0MzDH7fSm4fzBBI60bI3kvy4_s/export/pdf" aria-label="Download the preliminary findings on kindergarten retention as a PDF">
-        <img src="k-retention.jpg" alt="" width="720" height="405" loading="lazy">
+      <a class="thumb doc" href="kindergarten-retention-one-pager.pdf" download aria-label="Download the kindergarten retention findings one-pager as a PDF">
+        <img src="kindergarten-retention-one-pager.jpg" alt="" width="900" height="1273" loading="lazy">
         <span class="glare"></span>
         <span class="badge"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg>Findings</span>
       </a>
       <div class="body">
-        <p class="kind">Working paper <span>Preliminary Findings, paper expected Mid-2027</span></p>
-        <h3><a href="https://docs.google.com/presentation/d/1i59aetPKAr4yu6EOH0MzDH7fSm4fzBBI60bI3kvy4_s/edit?usp=sharing">Kindergarten Retention and Third-Grade Outcomes in Texas: Evidence from Statewide Linked Administrative Data</a></h3>
+        <p class="kind">Working paper <span>Findings One-Pager, paper expected Mid-2027</span></p>
+        <h3><a href="kindergarten-retention-one-pager.pdf">Kindergarten Retention and Third-Grade Outcomes in Texas: Evidence from Statewide Linked Administrative Data</a></h3>
         <p class="by">D. Antoine, E. Lanai and <b>D. Suryavanshi</b></p>
-        <p class="desc">Should children who start kindergarten not ready repeat it? With the UT Dallas Education Research Center, I co-lead the analysis, linking early childhood, enrollment and assessment records for nearly 200,000 children to compare third-grade test scores, attendance and discipline for retained and promoted children, with sensitivity analysis for unobserved selection.</p>
+        <p class="desc">Should children who start kindergarten not ready repeat it? With the UT Dallas Education Research Center, I co-lead the analysis of about 193,000 not-ready kindergartners, linking early childhood, enrollment and assessment records to compare third-grade STAAR results, attendance and discipline for retained and promoted children. With readiness held equal, children who repeated kindergarten did no better by third grade and attended about 1.4 fewer days in first grade.</p>
         <div class="acts">
-          <a class="act go" href="https://docs.google.com/presentation/d/1i59aetPKAr4yu6EOH0MzDH7fSm4fzBBI60bI3kvy4_s/export/pdf"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg>Download findings</a>
-          <a class="act" href="https://docs.google.com/presentation/d/1i59aetPKAr4yu6EOH0MzDH7fSm4fzBBI60bI3kvy4_s/edit?usp=sharing"><svg class="i" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View slides</a>
+          <a class="act go" href="kindergarten-retention-one-pager.pdf" download><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg>Download one-pager</a>
         </div>
       </div>
     </article>
@@ -326,7 +340,7 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
         <span class="badge wait">Under review</span>
       </div>
       <div class="body">
-        <p class="kind">Journal article <span>Under review at the Journal of Public Health, submitted November 2026</span></p>
+        <p class="kind">Journal article <span>Submitted to Health Literacy and Communication Open</span></p>
         <h3>Exploring Factors Associated with Vaccine Hesitancy and Acceptance of COVID-19 Vaccines among Youth in Pune, India: A Health Belief Model Analysis</h3>
         <p class="by">N. Suryavanshi, G. Dhumal, <b>D. Suryavanshi</b>, V. Mhadeshwar and N. Gupte</p>
         <p class="desc">A study applying the Health Belief Model to COVID-19 vaccine hesitancy and acceptance among adolescents and young adults in Pune. I reviewed the statistical analysis and the manuscript.</p>
@@ -419,18 +433,18 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
     </article>
 
     <article class="card" data-cat="tools" id="w-hb3">
-      <div class="thumb art" role="img" aria-label="Illustration: a grid of dots standing for districts">
-        <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet">
-          <g id="dots"></g>
-          <text x="196" y="96" class="big">25+</text>
-          <text x="196" y="122" class="sm">districts’ board goals</text>
-          <text x="196" y="140" class="sm">60+ stakeholders</text>
-        </svg>
-      </div>
+      <a class="thumb" href="hb3-board-goals-analysis.pdf" download aria-label="Download the HB 3 Board Goals Analysis slides as a PDF">
+        <img src="hb3-board-goals.jpg" alt="" width="960" height="540" loading="lazy">
+        <span class="glare"></span>
+        <span class="badge"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg>Slides</span>
+      </a>
       <div class="body">
         <p class="kind">Analysis <span>Education Pioneers Summer Fellowship, 2024</span></p>
-        <h3>HB 3 Board Goals Analysis</h3>
+        <h3><a href="hb3-board-goals-analysis.pdf">HB 3 Board Goals Analysis</a></h3>
         <p class="desc">Board goals across 25+ priority districts in Dallas County and across Texas, presented to 60+ internal and external stakeholders. It became the basis for districts’ second-cycle goal setting.</p>
+        <div class="acts">
+          <a class="act go" href="hb3-board-goals-analysis.pdf" download><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg>Download slides</a>
+        </div>
       </div>
     </article>
 
@@ -456,8 +470,8 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
     </article>
 
     <article class="card" data-cat="dashboards" id="w-happy">
-      <a class="thumb" href="https://public.tableau.com/app/profile/dhruv.suryavanshi/viz/Team2_Final2/WorldHappinessAnalysis2024" aria-label="Open the World Happiness Analysis 2024 story on Tableau Public">
-        <img src="world-happiness.jpg" alt="" width="720" height="475" loading="lazy">
+      <a class="thumb doc" href="https://public.tableau.com/app/profile/dhruv.suryavanshi/viz/Team2_Final2/WorldHappinessAnalysis2024" aria-label="Open the World Happiness Analysis 2024 story on Tableau Public">
+        <img src="world-happiness-dashboard.jpg" alt="" width="1832" height="1644" loading="lazy">
         <span class="glare"></span>
         <span class="badge"><svg class="i" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>Open</span>
       </a>
@@ -477,9 +491,9 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
 
 <style>
 .tl{list-style:none;padding:0;position:relative}
-.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:14px;width:2px;background:linear-gradient(var(--orange),rgba(124,198,255,.55) 35%,rgba(255,255,255,.1))}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:14px;width:2px;background:linear-gradient(var(--orange),rgba(124,198,255,.55) 35%,rgba(255,255,255,.1))}
 .tl li{position:relative;display:grid;grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:4px 24px;padding:0 0 26px 38px}
-.tl li::before{content:"";position:absolute;left:1px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--sky)}
+.tl li::before{content:"";box-sizing:border-box;position:absolute;left:1px;top:5px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:2px solid var(--sky)}
 .tl li.on::before{background:var(--orange);border-color:var(--orange);animation:pulse 2.6s ease-out infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,107,44,.55)}70%{box-shadow:0 0 0 11px rgba(255,107,44,0)}100%{box-shadow:0 0 0 0 rgba(255,107,44,0)}}
 .tl time{font-size:14px;font-weight:650;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -572,17 +586,6 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
 {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-
-  // Generated part of one illustration (no data, just shapes).
-  const dots = $('#dots');
-  if (dots) {
-    let g = '';
-    for (let r = 0; r < 5; r++) for (let c = 0; c < 5; c++) {
-      const on = (r * 5 + c) % 7 === 3;
-      g += `<circle cx="${52 + c * 24}" cy="${52 + r * 24}" r="7" ${on ? 'class="o"' : 'fill="none" class="ss" stroke-width="1.5"'}/>`;
-    }
-    dots.innerHTML = g;
-  }
 
   // Cursor glow.
   const glow = $('#glow');
